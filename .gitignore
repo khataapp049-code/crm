@@ -1,13 +1,21 @@
+
 # Dependencies
 node_modules/
 .pnpm-store/
+__pycache__/
+*.py[cod]
 
 # Environment Variables & Secrets
 .env
-.env.local
-.env.production
+.env.*
+!.env.example
 
-# SQLite WAL and Temporary Files (keep the main .db file)
+# Database files and backups
+backend/data/*.db*
+backend/data/*.sqlite*
+backend/data/*.sqlite3*
+
+# SQLite temporary files
 *.db-wal
 *.db-shm
 *.db-journal
@@ -24,3 +32,11 @@ yarn-debug.log*
 # OS Files
 .DS_Store
 Thumbs.db
+
+# Python virtual environments
+venv/
+.venv/
+
+# Build artifacts
+dist/
+build/
