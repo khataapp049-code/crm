@@ -167,4 +167,5 @@ The WhatsApp CRM engine is backed by 21 interconnected relational tables in SQLi
 Detailed step-by-step instructions for deploying to Hostinger VPS with Docker Compose, Nginx reverse proxy, and Let's Encrypt SSL certificates are provided in:
 📄 `deploy/hostinger_deploy.md`
 #   c r m  
+ #   c r m  
  
