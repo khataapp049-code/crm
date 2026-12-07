@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: nastroblu-crm
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: node backend/src/server.js
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DB_PATH
+        value: backend/data/nastroblu_crm.db
+# Note: For persistent storage across redeployments on Render (Starter plan or above):
+# Uncomment the disk block below and set DB_PATH: /var/data/nastroblu_crm.db
+#    disk:
+#      name: nastroblu-data
+#      mountPath: /var/data
+#      sizeGB: 1

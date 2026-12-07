@@ -1,0 +1,145 @@
+/* Nastro Blu Retail CRM — Pixel-Perfect Light Canvas & Navy Sidebar Theme */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --sidebar-bg: #0f172a;
+  --canvas-bg: #f8fafc;
+  --card-bg: #ffffff;
+  --border-color: #e2e8f0;
+  --primary-blue: #2563eb;
+  --primary-navy: #1e3a8a;
+  --accent-gold: #f59e0b;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--canvas-bg);
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Card Styling */
+.nb-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.02);
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.nb-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.06), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
+}
+
+/* Sidebar Navigation Items */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: #94a3b8;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s ease;
+}
+
+.sidebar-link:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+
+.sidebar-link.active {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* WhatsApp CRM Dedicated Workspace Navigation (Purple Theme) */
+.wa-nav-link {
+  display: flex;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 12px;
+  color: #94a3b8;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.wa-nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.wa-nav-link.active {
+  background-color: #6366F1 !important;
+  color: #ffffff !important;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+}
+
+/* Status Badges */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-processing { background-color: #eff6ff; color: #2563eb; }
+.status-completed, .status-delivered { background-color: #f0fdf4; color: #16a34a; }
+.status-shipped { background-color: #faf5ff; color: #9333ea; }
+.status-pending { background-color: #fffbeb; color: #d97706; }
+.status-cancelled { background-color: #fef2f2; color: #dc2626; }
+
+/* Segment Badges */
+.badge-vip { background-color: #fef3c7; color: #b45309; }
+.badge-returning { background-color: #eff6ff; color: #2563eb; }
+.badge-new { background-color: #f0fdf4; color: #16a34a; }
+.badge-at-risk { background-color: #fff7ed; color: #c2410c; }
+.badge-inactive { background-color: #f1f5f9; color: #64748b; }
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Thermal POS Receipt Print Styles */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #thermal-receipt-modal, #thermal-receipt-modal * {
+    visibility: visible;
+  }
+  #thermal-receipt-modal {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 80mm;
+    margin: 0;
+    padding: 10px;
+    background: #fff !important;
+    color: #000 !important;
+    font-family: monospace !important;
+    font-size: 11px !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

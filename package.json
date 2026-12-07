@@ -1,0 +1,24 @@
+{
+  "name": "nastroblu-crm",
+  "version": "1.0.0",
+  "description": "Nastro Blu Retail CRM & POS Platform",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "seed": "node backend/src/db/seed.js",
+    "test": "node --test backend/tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "retail",
+    "crm",
+    "pos",
+    "ecommerce",
+    "whatsapp",
+    "nastroblu"
+  ],
+  "author": "Nastro Blu Engineering",
+  "license": "UNLICENSED"
+}
